@@ -1,6 +1,6 @@
 
 ## Welcome to my profile! 😊
-### Desenvolvedor de sistemas FullStack
+### Engenheiro de Plataforma TI e Desenvolvedor FullStack
 
  - 🎓 Sistemas de Informação.
  - 📚  Formado no curso técnico em Desenvolvimento de Sistemas.
